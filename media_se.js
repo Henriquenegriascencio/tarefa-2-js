@@ -11,4 +11,4 @@ if (media >= 70){
 }else{
     result = "Reprovado"
 }
-console.log("O Aluno(a)" + aluno + "tem a média" + media + "e está:" + result);
+console.log("O Aluno " + aluno + " tem a média " + media + " e está: " + result);
